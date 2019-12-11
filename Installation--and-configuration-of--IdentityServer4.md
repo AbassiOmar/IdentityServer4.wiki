@@ -7,9 +7,9 @@
 
    *  configure our project to use this ressource: 
      
-    services.AddIdentityServer()
-                .AddInMemoryClients(Config.Clients)
-                .AddInMemoryApiResources(Config.Apis)
-                .AddInMemoryIdentityResources(Config.Ids);
+    `services.AddIdentityServer()`
+                `.AddInMemoryClients(Config.Clients)`
+                `.AddInMemoryApiResources(Config.Apis)`
+                `.AddInMemoryIdentityResources(Config.Ids);`
    *  add the IdentityServer middelWare to Configure methode in our startup.cs
-        app.UseIdentityServer();
+        `app.UseIdentityServer();`
