@@ -10,4 +10,5 @@ ConfigurationService DI put the configuration into appsettings.json
                `});`
 
 Configure pipeline
-         app.UseAuthentication();
+         app.UseAuthentication()
+3. The last step add     [Authorize] attribute in header of controller
