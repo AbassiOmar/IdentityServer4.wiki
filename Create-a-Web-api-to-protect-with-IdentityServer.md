@@ -1,6 +1,6 @@
 1. Create a Web api in your solution "ProtectedApi"
 2. Add the authentication services to DI (dependency injection) and the authentication middleware to the pipeline
-ConfigurationService DI
+ConfigurationService DI put the configuration into appsettings.json
  `services.AddAuthentication("Bearer")`
                `.AddJwtBearer(options =>`
                `{`
